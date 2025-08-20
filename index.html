@@ -1,0 +1,174 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> displays site properly based on user's device
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Interactive card details form</title>
+
+  Feel free to remove these styles or customise in your own stylesheet 👍
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+
+  0000 0000 0000 0000
+  Jane Appleseed
+  00/00
+
+  000
+
+  Cardholder Name
+  e.g. Jane Appleseed
+
+  Card Number
+  e.g. 1234 5678 9123 0000
+
+  Exp. Date (MM/YY)
+  MM
+  YY
+
+  CVC
+  e.g. 123
+
+  Confirm
+
+  Completed state start
+
+  Thank you!
+  We've added your card details
+  Continue
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div>
+</body>
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Credit Card Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <div class="card-section">
+        Front of the card
+        <div class="card front">
+            <div class="chip"></div>
+            <div class="card-number" id="display-number">0000 0000 0000 0000</div>
+            <div class="card-details">
+                <span id="display-name">JANE APPLESEED</span>
+                <span id="display-exp">00/00</span>
+            </div>
+        </div>
+
+        Back of the card
+        <div class="card back">
+            <div class="black-strip"></div>
+            <div class="cvc-box" id="display-cvc">000</div>
+        </div>
+    </div>
+
+    <div class="form-section">
+        <form>
+            <label>Cardholder Name</label>
+            <input type="text" id="card-name" placeholder="e.g. Jane Appleseed">
+
+            <label>Card Number</label>
+            <input type="text" id="card-number" placeholder="e.g. 1234 5678 9123 0000" maxlength="19">
+
+            <div class="row">
+                <div>
+                    <label>Exp. Date (MM/YY)</label>
+                    <div class="exp-inputs">
+                        <input type="text" id="exp-month" placeholder="MM" maxlength="2">
+                        <input type="text" id="exp-year" placeholder="YY" maxlength="2">
+                    </div>
+                </div>
+                <div>
+                    <label>CVC</label>
+                    <input type="text" id="cvc" placeholder="e.g. 123" maxlength="3">
+                </div>
+            </div>
+
+            <button type="button">Confirm</button>
+        </form>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Card Details Form</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main>
+    <section class="card-display">
+      <div class="card-front">
+        <!-- <img src="images/card-logo.svg" alt="logo"> -->
+
+        <img src="images/bg-card-front.png" alt="Card Front">
+        <div class="card-details">
+          <p class="card-number">0000 0000 0000 0000</p>
+          <div class="card-footer">
+            <span class="card-name">JANE APPLESEED</span>
+            <span class="card-expiry">00/00</span>
+          </div>
+        </div>
+      </div>
+      <div class="card-back">
+        <img src="images/bg-card-back.png" alt="Card Back">
+        <span class="card-cvc">000</span>
+      </div>
+    </section>
+
+    <section class="form-section">
+      <form id="card-form">
+        <label>CARDHOLDER NAME
+          <input type="text" id="name" placeholder="e.g. Jane Appleseed" required>
+        </label>
+        <label>CARD NUMBER
+          <input type="text" id="number" maxlength="19" placeholder="e.g. 1234 5678 9123 0000" required>
+        </label>
+        <div class="flex-row">
+          <label>EXP. DATE (MM/YY)
+            <div class="flex-row">
+              <input type="text" id="month" maxlength="2" placeholder="MM" required>
+              <input type="text" id="year" maxlength="2" placeholder="YY" required>
+            </div>
+          </label>
+          <label>CVC
+            <input type="text" id="cvc" maxlength="3" placeholder="e.g. 123" required>
+          </label>
+        </div>
+        <button type="submit">Confirm</button>
+      </form>
+
+      <div class="thank-you hidden">
+        <img src="images/icon-complete.svg" alt="Complete">
+        <h2>THANK YOU!</h2>
+        <p>We’ve added your card details</p>
+        <button id="continue">Continue</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

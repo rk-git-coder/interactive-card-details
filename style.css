@@ -1,0 +1,316 @@
+/* 
+body {
+    font-family: Arial, sans-serif;
+    background: #fdfdfd;
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 40px;
+    padding: 20px;
+}
+
+.card-section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card {
+    width: 320px;
+    height: 190px;
+    border-radius: 12px;
+    color: white;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.front {
+    background: linear-gradient(135deg, #7b2ff7, #f107a3);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.chip {
+    width: 40px;
+    height: 30px;
+    border-radius: 4px;
+    background: white;
+}
+
+.card-number {
+    font-size: 1.3rem;
+    letter-spacing: 3px;
+}
+
+.card-details {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+}
+
+.back {
+    background: linear-gradient(135deg, #cccccc, #eeeeee);
+    position: relative;
+}
+
+.black-strip {
+    background: black;
+    height: 40px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.cvc-box {
+    position: absolute;
+    right: 20px;
+    top: 80px;
+    background: #ddd;
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: black;
+    font-weight: bold;
+}
+
+.form-section {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 350px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+}
+
+.exp-inputs {
+    display: flex;
+    gap: 5px;
+}
+
+button {
+    margin-top: 15px;
+    width: 100%;
+    padding: 10px;
+    background: #2d0a4b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #431a6d;
+}
+.thankyou-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 350px;
+    padding: 20px;
+    text-align: center;
+}
+
+.tick-icon {
+    background: linear-gradient(135deg, #7b2ff7, #f107a3);
+    color: white;
+    font-size: 2rem;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.thankyou-section h2 {
+    margin: 10px 0;
+    font-size: 1.5rem;
+}
+
+.thankyou-section p {
+    color: gray;
+    margin-bottom: 20px;
+}
+
+.thankyou-section button {
+    width: 100%;
+    padding: 10px;
+    background: #2d0a4b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.thankyou-section button:hover {
+    background: #431a6d;
+} */
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Space Grotesk', sans-serif;
+  margin: 0;
+  background-color: hsl(0, 0%, 100%);
+}
+
+main {
+  display: flex;
+  min-height: 100vh;
+}
+
+.card-display {
+  background: url('images/bg-main-desktop.png') no-repeat center/cover;
+  width: 40%;
+  padding: 2rem;
+  position: relative;
+}
+
+.card-front, .card-back {
+  position: relative;
+  max-width: 400px;
+}
+img{
+    top: 20px;
+  z-index: 2; 
+}
+
+.card-front {
+  top: 20px;
+  z-index: 2;
+}
+.card-back {
+  top: 50px;
+  left: 80px;
+}
+
+.card-details {
+  position: absolute;
+  top: 60%;
+  left: 10%;
+  color: white;
+  width: 80%;
+}
+.card-number {
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+}
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+.card-cvc {
+  position: absolute;
+  top: 45%;
+  right: 15%;
+  color: white;
+  font-size: 0.9rem;
+}
+
+.form-section {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+form {
+  max-width: 350px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+label {
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  color: hsl(278, 68%, 11%);
+}
+
+input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid hsl(270, 3%, 87%);
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+input:focus {
+  outline: none;
+  border: 1px solid hsl(249, 99%, 64%);
+}
+
+.flex-row {
+  display: flex;
+  gap: 0.5rem;
+}
+
+button {
+  background-color: hsl(278, 68%, 11%);
+  color: white;
+  border: none;
+  padding: 0.75rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.thank-you {
+  text-align: center;
+}
+.hidden {
+  display: none;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+  }
+  .card-display {
+    background: url('images/bg-main-mobile.png') no-repeat center/cover;
+    width: 100%;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .card-front {
+    top: 0;
+  }
+  .card-back {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    left: auto;
+  }
+}
